@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference-Guided Model Audit"
+  short_description: "Audit code against project references"
+  default_prompt: "Use $reference-guided-model-audit to review the current model code and compare its physical assumptions against project reference documents."
